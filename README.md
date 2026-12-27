@@ -245,3 +245,18 @@ QA Automation Fresher with hands-on experience in Playwright, JavaScript, API Te
 - Set ZOHO_ZIA_URL to your authorized test URL.
 - Generate local authentication state at playwright/.auth/user.json.
 - Keep authentication state private.
+
+## Test Execution Evidence
+
+- [HR Leave Summary](evidence/01-ui-leave-summary.png)
+- [AI Leave Balance Validation](evidence/02-zia-leave-balance.png)
+- [AI Leave Cancellation](evidence/03-zia-leave-cancellation.png)
+- [OAuth Authentication Testing](evidence/04-tc16a-oauth-token-redacted.png)
+- [Negative Authorization Testing](evidence/05-tc16b-invalid-authorization-code.png)
+- [API Validation - 5/5 Passed](evidence/06-tc17-api-assertions-5of5.png)
+- [API Defect - HTTP 500](evidence/07-tc18-invalid-token-http500.png)
+- [Mobile Responsive Testing](evidence/08-mobile-responsive-layout.png)
+- [Playwright Automation Report](evidence/09-tc23-playwright-live-pass.png)
+- [Original Project CI Results](evidence/10-ci-original-project-two-passes.png)
+
+[View Complete Test Evidence](evidence/README.md)
