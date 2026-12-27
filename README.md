@@ -1,4 +1,4 @@
-﻿# AI HR Helpdesk QA Testing
+﻿# ZOHO People-HR Helpdesk-Manual & AI-Assisted Testing
 
 
 
