@@ -122,6 +122,12 @@ An independent QA portfolio project evaluating Zoho People and its Zia AI assist
 
 Results are based on the tested samples. Some scenarios require further evidence or access.
 
+## Live TC23 Setup
+
+- Set ZOHO_ZIA_URL to your authorized test URL.
+- Generate local authentication state at playwright/.auth/user.json.
+- Keep authentication state private.
+
 
 
 ## Key Defects and Observations
@@ -223,29 +229,6 @@ Live authenticated Zoho testing is performed locally.
 
 - Improve automated API and UI integration checks.
 
-
-
-## About the Author
-
-
-
-Sneha Deshmukh
-
-
-
-QA Automation Fresher with hands-on experience in Playwright, JavaScript, API Testing, GitHub Actions and AI-assisted testing projects.
-
-
-
-
-
-
-## Live TC23 Setup
-
-- Set ZOHO_ZIA_URL to your authorized test URL.
-- Generate local authentication state at playwright/.auth/user.json.
-- Keep authentication state private.
-
 ## Test Execution Evidence
 
 - [HR Leave Summary](evidence/01-ui-leave-summary.png)
@@ -260,3 +243,27 @@ QA Automation Fresher with hands-on experience in Playwright, JavaScript, API Te
 - [Original Project CI Results](evidence/10-ci-original-project-two-passes.png)
 
 [View Complete Test Evidence](evidence/README.md)
+
+## Manual Testing Coverage
+
+- Functional Testing - Employee leave management workflows.
+- End-to-End Testing - Leave balance, application and cancellation.
+- Exploratory Testing - AI chatbot behavior and unexpected responses.
+- Positive and Negative Testing - Valid and invalid user inputs.
+- Usability Testing - Chatbot interaction and response readability.
+- Mobile Web Testing - Responsive layout using Chrome DevTools.
+- Accessibility Testing - Keyboard navigation and interaction.
+- Network Recovery Testing - Chatbot behavior after network interruption.
+- Defect Identification and Documentation - Expected vs actual results.
+
+## About the Author
+
+**Sneha Deshmukh**
+
+QA fresher with hands-on project experience in Automation testing, Manual Testing,
+AI Chatbot Testing, Playwright, JavaScript, REST API Testing,
+Postman, Git, GitHub Actions and CI/CD.
+
+Transitioning from an HR background into Software Quality
+Assurance, with a strong interest in AI-driven testing,
+test automation and product quality.
